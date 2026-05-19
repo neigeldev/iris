@@ -1,0 +1,13 @@
+{
+  "name": "@iris/brain",
+  "version": "0.0.1",
+  "description": "Headless, accessibility-first primitives for the Iris UI library. No styling.",
+  "sideEffects": false,
+  "peerDependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/core": "^21.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

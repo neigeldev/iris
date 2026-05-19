@@ -1,0 +1,49 @@
+<main class="min-h-dvh bg-background text-foreground">
+  <div class="mx-auto flex max-w-3xl flex-col gap-12 px-6 py-16">
+    <header class="flex items-start justify-between">
+      <div class="space-y-1">
+        <p class="text-xs font-medium uppercase tracking-widest text-muted-foreground">
+          iris · playground
+        </p>
+        <h1 class="text-3xl font-semibold tracking-tight">Button</h1>
+        <p class="max-w-prose text-sm text-muted-foreground">
+          Headless primitive from <code class="rounded bg-muted px-1.5 py-0.5 text-xs">@iris/brain</code>,
+          styled by <code class="rounded bg-muted px-1.5 py-0.5 text-xs">@iris/helm</code>.
+        </p>
+      </div>
+      <button hlmBtn variant="ghost" size="sm" (click)="toggleTheme()">
+        {{ theme() === 'light' ? 'Dark' : 'Light' }}
+      </button>
+    </header>
+
+    <section class="space-y-3">
+      <h2 class="text-xs font-medium uppercase tracking-widest text-muted-foreground">Variants</h2>
+      <div class="flex flex-wrap items-center gap-3">
+        <button hlmBtn>Default</button>
+        <button hlmBtn variant="secondary">Secondary</button>
+        <button hlmBtn variant="outline">Outline</button>
+        <button hlmBtn variant="ghost">Ghost</button>
+        <button hlmBtn variant="destructive">Destructive</button>
+        <a hlmBtn variant="link" href="#">Link</a>
+      </div>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-xs font-medium uppercase tracking-widest text-muted-foreground">Sizes</h2>
+      <div class="flex flex-wrap items-center gap-3">
+        <button hlmBtn size="sm">Small</button>
+        <button hlmBtn size="md">Medium</button>
+        <button hlmBtn size="lg">Large</button>
+      </div>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-xs font-medium uppercase tracking-widest text-muted-foreground">States</h2>
+      <div class="flex flex-wrap items-center gap-3">
+        <button hlmBtn disabled>Disabled</button>
+        <button hlmBtn variant="outline" loading>Loading</button>
+        <a hlmBtn variant="outline" href="#" disabled>Disabled link</a>
+      </div>
+    </section>
+  </div>
+</main>

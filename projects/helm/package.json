@@ -1,0 +1,17 @@
+{
+  "name": "@iris/helm",
+  "version": "0.0.1",
+  "description": "Styled, TailwindCSS-based, copy-friendly components for the Iris UI library. Composes @iris/brain primitives.",
+  "sideEffects": false,
+  "peerDependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@iris/brain": "^0.0.1",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  }
+}

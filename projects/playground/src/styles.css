@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+@import '../../helm/src/lib/styles/tokens.css';
+
+@source "../../helm/src/**/*.{ts,html}";
+@source "../../brain/src/**/*.{ts,html}";
